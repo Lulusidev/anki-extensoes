@@ -1,0 +1,5 @@
+NOTAS-LUIS.md
+__pycache__/
+*.pyc
+meta.json
+src/quadro_inicial/user_files/quadro-*

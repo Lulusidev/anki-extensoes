@@ -1,0 +1,18 @@
+{
+  "tempo_por_tipo": true,
+  "segundos_novo": 15,
+  "segundos_aprendendo": 6,
+  "segundos_revisao": 0,
+  "palavras_base": 12,
+  "segundos_por_palavra_extra": 0.25,
+  "segundos_max": 25,
+  "alerta_antes": 2,
+  "freio": true,
+  "freio_again_no_dia": 3,
+  "freio_tag": "freio",
+  "novos_auto": false,
+  "novos_deck": "",
+  "novos_faixas": [[0, 10], [50, 20], [65, 35], [80, 50]],
+  "novos_teto_dia": 100,
+  "novos_dia_leve": 30
+}

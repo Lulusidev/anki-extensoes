@@ -1,0 +1,2 @@
+As imagens escolhidas no painel do Quadro ficam aqui.
+O Anki guarda esta pasta quando a extensão é atualizada.
